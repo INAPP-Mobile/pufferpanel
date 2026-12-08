@@ -2,6 +2,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/pufferpanel)
 
+![PufferPanel dashboard](assets/screenshot-dashboard.png)
+
+*The PufferPanel dashboard — manage game servers, nodes, users, and templates from one panel.*
+
 PufferPanel — open-source game server management panel. Manage Minecraft, CS2, Valheim, and 50+ other game servers from a clean web UI with per-server users, file manager, console, stats, and SFTP access.
 
 ## Source Repository
